@@ -1,0 +1,20 @@
+{
+  "name": "codigo-agente",
+  "version": "1.0.0",
+  "description": "Página de acesso premium para o Agente de Auditoria Comercial por IA",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "saas",
+    "premium",
+    "lead-capture",
+    "agent"
+  ],
+  "author": "Código Conversão",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
